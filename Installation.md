@@ -1,5 +1,3 @@
-## Allo Allo.
-
 ### Betriebsystem
 Hie weri mini Vorschläg fer an Installation fa webtrack. Alli sache wa wier brüche sind OpenSource, das heisst äs isch alles an bitz pain in the ass mit Windows. Ich hä mal an mit Linux Mint afa entwicklu, bmLP1 und alli annru Ubuntu-Distros gänt aber genauso güot. Wenneder aber uf Windows welled bliibu sellti das öi ga. Abu und wenn jemand nid zfridu isch oder Verbessrigsvorschläg het, eifach mäldu.
 
@@ -8,4 +6,11 @@ Was öi zuma Webapp khert isch an Webserver. Linux het standardmässig an Apache
 
 ###Git
 
-Unner Windows gits as gäbis Tool fa [GitHub](https://windows.github.com/). Das installiert glöibs öi automatisch Git mit
+Unner Windows gits as gäbis Tool fa [GitHub](https://windows.github.com/). Das installiert glöibs öi automatisch Git mit. Unner Linux eifach uf [Git-SCM](http://git-scm.com/) ga und downloadu.
+Na der Installation fa Git miesseder no ds Repo klonu. Derzüo gäder in ewwers Arbeitsverzeichnis (ufer Konsola oder Git-Konsola) und gäbet das i
+
+`$ git clone https://github.com/PanteraLX/webtrack.git`
+
+Na dem sellti alli Dateie uf ewwum Verzeichnis liggu. Wenneder nacher uf index.html gäd merkeder dass das no scheisse üsgseht. Fer an Preview fa der App miesseder no nodeJS installieru.
+
+###NodeJS
