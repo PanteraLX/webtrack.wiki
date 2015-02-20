@@ -11,14 +11,24 @@ Na der Installation fa Git miesseder no ds Repo klonu. Derzüo gäder in ewwers 
 
 `git clone https://github.com/PanteraLX/webtrack.git`
 
-Na dem sellti alli Dateie uf ewwum Verzeichnis liggu. Wenneder nacher uf index.html gäd merkeder dass das no scheisse üsgseht. Fer an Preview fa der App miesseder no nodeJS installieru.
+Na dem sellti alli Dateie uf ewwum Verzeichnis liggu. Wenneder nacher uf index.html gäd merkeder dass das no scheisse üsgseht. Fer an Preview fa der App miesseder no nodeJS installieru. Ab hie schribi jetz uf hochtitsch... :)
 
 ###NodeJS
 [NodeJS](http://nodejs.org/) herunterladen und installieren. Mit Hilfe des Node Package Managers (npm) können wir verschiedene benötigte Pakete installieren. Konsole (Linux) oder NodeJS-Konsole (Windows) öffnen und folgende Befehle eingeben
 
 `npm install -g yo bower grunt-cli gulp karma`
 
-Nach der Installation könnt ihr in eurem Arbeitsverzeichnis eine Preview-App starten. Das macht ihr mit
+Es fehlen nun noch zwei Ordner, die nicht auf GitHub geladen werden (siehe .gitignore). Das wäre der Ordner mit den Bower-Komponenten. Dieser umfasst die ganzen Framworks und Bibliotheken die wir brauchen. Weitere Komponenten können im bower.json file erfasst werden. Mit dem folgenden Befehl werden nun Angular und Konsorten installiert, ih solltet euch wie immer im Arbeitsverzeichnis befinden.
+
+`cd /(Arbeitsverzeichnis)`
+
+`bower install`
+
+Der andere Ordner beinhaltet die Node-Module. Dieser umfasst vor allem grunt, das ist der Builder der Preview-,Test- und Prod-Apps für uns erstellt.
+
+`npm install`
+
+Nach der Installation der Abhängigkeiten könnt ihr in eurem Arbeitsverzeichnis eine Preview-App starten. Das macht ihr mit
 
 `grunt serve`
 
