@@ -16,7 +16,7 @@ Na dem sellti alli Dateie uf ewwum Verzeichnis liggu. Wenneder nacher uf index.h
 ###NodeJS
 [NodeJS](http://nodejs.org/) herunterladen und installieren. Mit Hilfe des Node Package Managers (npm) können wir verschiedene benötigte Pakete installieren. Konsole (Linux) oder NodeJS-Konsole (Windows) öffnen und folgende Befehle eingeben
 
-`npm install -g yo bower grunt-cli gulp karma`
+`npm install -g yo bower grunt-cli gulp`
 
 Es fehlen nun noch zwei Ordner, die nicht auf GitHub geladen werden (siehe .gitignore). Das wäre der Ordner mit den Bower-Komponenten. Dieser umfasst die ganzen Framworks und Bibliotheken die wir brauchen. Weitere Komponenten können im bower.json file erfasst werden. Mit dem folgenden Befehl werden nun Angular und Konsorten installiert, ih solltet euch wie immer im Arbeitsverzeichnis befinden.
 
