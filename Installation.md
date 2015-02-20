@@ -7,7 +7,7 @@ Was öi zuma Webapp khert isch an Webserver. Linux het standardmässig an Apache
 ###Git
 
 Unner Windows gits as gäbis Tool fa [GitHub](https://windows.github.com/). Das installiert glöibs öi automatisch Git mit. Unner Linux eifach uf [Git-SCM](http://git-scm.com/) ga und downloadu.
-Na der Installation fa Git miesseder no ds Repo klonu. Derzüo gäder in ewwers Arbeitsverzeichnis (ufer Konsola oder Git-Konsola) und gäbet das i
+Na der Installation fa Git miesseder no ds Repo klonu. Derzüo gäder in ewwers Arbeitsverzeichnis (ufer Konsola oder Git-Konsola) und gäbet das i, bi Windows geit das alles agnehmer mit dum GitHub-Gui.
 
 `git clone https://github.com/PanteraLX/webtrack.git`
 
