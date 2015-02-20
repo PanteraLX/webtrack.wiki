@@ -16,7 +16,7 @@ Na dem sellti alli Dateie uf ewwum Verzeichnis liggu. Wenneder nacher uf index.h
 ###NodeJS
 [NodeJS](http://nodejs.org/) herunterladen und installieren. Mit Hilfe des Node Package Managers (npm) können wir verschiedene benötigte Pakete installieren. Konsole (Linux) oder NodeJS-Konsole (Windows) öffnen und folgende Befehle eingeben
 
-`npm install -g yo bower grunt-cli gulp`
+`npm install -g yo bower grunt-cli gulp karma`
 
 Nach der Installation könnt ihr in eurem Arbeitsverzeichnis eine Preview-App starten. Das macht ihr mit
 
