@@ -2,7 +2,7 @@
 
 ### Git Pull
 
-`git pull remotename branchname` aktualisiert das lokale Repo mit dem von Github. Vorher bitte alle Änderung einchecken/commiten. Bei Merge-Errors abbrechen mit `git merge --abort`
+`git pull remotename branchname` aktualisiert das lokale Repo mit dem von Github. Vorher bitte alle Änderung einchecken/commiten. Sollte jedes mal bevor Ihr an webtrack beginnt zu arbeiten gemacht werden Bei Merge-Errors abbrechen mit `git merge --abort`
 
 ### Git Add
 
