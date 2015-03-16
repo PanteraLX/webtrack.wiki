@@ -35,4 +35,4 @@ Nach der Installation der Abhängigkeiten könnt ihr in eurem Arbeitsverzeichnis
 Ein neuer Tab im Browser eures Vertrauens sollte sich öffnen mit einer Testapp. Grunt bietet eine Livereload-Funktion an, das heisst solange ihr diesen Tab offen habt, wird jede gespeicherte Änderung automatisch übernommen.
 
 ###IDE
-Welches ihr wollt... Eclipse bietet in seiner JavaScript-Version ein Plugin für AngularJS an.
+Welches ihr wollt... Eclipse bietet in seiner JavaScript-Version ein Plugin für AngularJS an. Eine weitere gute Alternative ist WebStorm, mit der iet-gibb.ch Mailadresse kann man einen gratis Account beantragen
