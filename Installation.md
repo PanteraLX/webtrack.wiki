@@ -1,9 +1,6 @@
 ### Betriebsystem
 Hie weri mini Vorschläg fer an Installation fa webtrack. Alli sache wa wier brüche sind OpenSource, das heisst äs isch alles an bitz pain in the ass mit Windows. Ich hä mal an mit Linux Mint afa entwicklu, bmLP1 und alli annru Ubuntu-Distros gänt aber genauso güot. Wenneder aber uf Windows welled bliibu sellti das öi ga. Abu und wenn jemand nid zfridu isch oder Verbessrigsvorschläg het, eifach mäldu.
 
-###Webserver
-Was öi zuma Webapp khert isch an Webserver. Linux het standardmässig an Apache-Server dri. Fer Windows gits no di gäbigu XAMPP-Päcklini. Ich hä miis Arbeistverzeichnis im root-Ordner fam Apache. Unner Linux weri das in /var/www/html/(webtrack) und in windows C:/xampp/htdocs/(webtrack).
-
 ###Git
 
 Unner Windows gits as gäbis Tool fa [GitHub](https://windows.github.com/). Das installiert glöibs öi automatisch Git mit. Unner Linux eifach uf [Git-SCM](http://git-scm.com/) ga und downloadu.
